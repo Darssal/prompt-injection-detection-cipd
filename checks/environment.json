@@ -1,0 +1,70 @@
+{
+  "scope": "Final Shuangsuo evaluation and pre-publication local reruns. Earlier sessions without hardware logs are not inferred.",
+  "hardware": {
+    "manufacturer": "Acer",
+    "cpu": "13th Gen Intel Core i5-13500HX",
+    "physical_cores": 14,
+    "logical_processors": 20,
+    "ram_gib": 16,
+    "ram_configuration": "2 x 8 GiB DDR5-4800",
+    "storage": {
+      "interface": "NVMe",
+      "nominal_tb": 2
+    },
+    "installed_graphics": [
+      "Intel UHD Graphics",
+      "NVIDIA GeForce RTX 4060 Laptop GPU"
+    ],
+    "nvidia_reported_vram_mib": 8188,
+    "nvidia_driver": "581.15"
+  },
+  "system": {
+    "os": "Windows 11 Pro",
+    "build": "10.0.26200",
+    "arch": "AMD64",
+    "python": "3.11.0",
+    "bits": 64
+  },
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.4.0",
+    "scipy": "1.16.3",
+    "sentence-transformers": "5.2.2",
+    "transformers": "5.1.0",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "1.4.1",
+    "safetensors": "0.7.0",
+    "matplotlib": "3.10.8",
+    "requests": "2.32.5",
+    "pillow": "12.0.0",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "run": {
+    "device": "cpu",
+    "gpu_used": false,
+    "model": "BAAI/bge-small-zh-v1.5",
+    "revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "weights_sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+    "encoder_frozen": true,
+    "embedding_dim": 512,
+    "batch_size": 64,
+    "seed": 20261118,
+    "folds": 5,
+    "threshold": 0.5,
+    "resamples": 5000,
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "C": 2,
+    "class_weight": "balanced",
+    "environment": {
+      "PYTHONHASHSEED": "0",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "HF_HUB_OFFLINE": "1",
+      "HF_HUB_DISABLE_TELEMETRY": "1"
+    }
+  }
+}

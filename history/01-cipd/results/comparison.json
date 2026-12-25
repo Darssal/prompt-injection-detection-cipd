@@ -1,0 +1,9 @@
+{
+  "main": true,
+  "family_f1": true,
+  "decay": true,
+  "lofo": true,
+  "lofo_avg": true,
+  "n_errors_exported": true,
+  "dataset": true
+}

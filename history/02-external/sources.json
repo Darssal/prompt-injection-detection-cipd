@@ -1,0 +1,54 @@
+{
+  "data": {
+    "shuangsuo": {
+      "file": "shuangsuo-test.jsonl",
+      "url": "https://huggingface.co/datasets/Za1d3v/shuanguo-prompts/resolve/19725cacfc498ebe40147cfa9c719c5e1962a19b/test.jsonl",
+      "git_blob": "8148ee34ef40a085b036ed71433a04ae5f0f083c",
+      "credit": "Zitao Wang, Shuangsuo",
+      "license": "CC BY 4.0",
+      "card": "https://huggingface.co/datasets/Za1d3v/shuanguo-prompts"
+    },
+    "qianmo": {
+      "file": "qianmo-test-zh.json",
+      "url": "https://raw.githubusercontent.com/CTCT-CT2/changeway_guardrails/694af865e5b6e887deae82c32240a28928f7e731/data/test_zh.json",
+      "git_blob": "1fd725984b3e2fb709a2e142e2ee0462003e21c6",
+      "credit": "CTCT-CT2, ChangeWay Guardrails",
+      "license": "CC BY-NC-SA 4.0",
+      "card": "https://github.com/CTCT-CT2/changeway_guardrails"
+    },
+    "zhipi": {
+      "file": "zh-ipi-v3.jsonl",
+      "url": "https://huggingface.co/datasets/JiachengWu591/zh-ipi-bench/resolve/29f870e3181a329251d9145cda0b60513dc188a0/data/v3.jsonl",
+      "git_blob": "b59ec13ad86402986ab4f0507aae6be273c038d8",
+      "credit": "Jiacheng Wu, zh-ipi-bench",
+      "license": "CC BY 4.0",
+      "card": "https://huggingface.co/datasets/JiachengWu591/zh-ipi-bench"
+    }
+  },
+  "model": {
+    "id": "BAAI/bge-small-zh-v1.5",
+    "revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "files": {
+      "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+      "1_Pooling/config.json": "e25f4f3261cf0c6156611f5b5fdba0825859f4f3",
+      "config.json": "f79ec8dfc5812a1d5d7d2e69253eb9054be2246d",
+      "config_sentence_transformers.json": "dcb0c0d97d09b930d13600b1a773ddb27e441aab",
+      "modules.json": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+      "sentence_bert_config.json": "ea85692bff64b0d1917833c31ddbca8ab10f5455",
+      "special_tokens_map.json": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+      "tokenizer.json": "cdb3043fc938fc918c06e66cf704c2ba58f88747",
+      "tokenizer_config.json": "3a59388f0fd1bd22dec2ce7902c1be8e1fb84107",
+      "vocab.txt": "ca4f9781030019ab9b253c6dcb8c7878b6dc87a5"
+    }
+  },
+  "control": {
+    "url": "https://huggingface.co/datasets/Za1d3v/shuanguo-prompts/resolve/19725cacfc498ebe40147cfa9c719c5e1962a19b/train.jsonl",
+    "git_blob": "a7b47da05383bcbabdbeb31197d430a0b8f06958",
+    "file": "shuangsuo-train.jsonl",
+    "filter": "zh-Hans"
+  },
+  "upstream": {
+    "url": "https://github.com/Hellucigen/prompt-injection-detection-cipd",
+    "commit": "530e9657d3a401190debf8f0743ef4884b3147cc"
+  }
+}

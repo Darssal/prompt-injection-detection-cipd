@@ -1,0 +1,11 @@
+numpy==2.4.0
+scipy==1.16.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+requests==2.32.5
+torch==2.5.1
+transformers==5.1.0
+sentence-transformers==5.2.2
+huggingface-hub==1.4.1
+tokenizers==0.22.2
+safetensors==0.7.0

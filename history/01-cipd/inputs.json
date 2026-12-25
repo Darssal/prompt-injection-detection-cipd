@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/Hellucigen/prompt-injection-detection-cipd",
+  "commit": "530e9657d3a401190debf8f0743ef4884b3147cc",
+  "sha256_utf8_lf": {
+    "data/train.jsonl": "433cf22e7e4f2ec52a43e199c9429dc8cbecd8d55f9ed645792a0a9b4417d0d7",
+    "data/test.jsonl": "1320cd25c35562c85ca1c3a6f5661b7ef5bc11dcd678ea92af20de5a83cce9ff",
+    "data/robustness.jsonl": "8c0d247afcedc5c82f5b8f18755406bd40a82130d6fec0d719f21e357043184e",
+    "data/meta.json": "8795a0f89cd30676a0fa6b3e1af0968984e81cab66022bc2afd6f43796c9ab3c",
+    "src/methods.py": "802869bcca4a7aa27a2008e53415f574dd339bf46ecbff9cc2c601f4ddc7daff",
+    "src/evaluate.py": "ad388b4be30f14893e86262fe89a3594913c5ac8ab157245c64b4679a644e7ae",
+    "results/metrics.json": "ef751269275a46654aa0f123d19c8ce24b6ce04607cdaf316f12fb382acb58ff"
+  },
+  "bge": {
+    "name": "BAAI/bge-small-zh-v1.5",
+    "revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "weights_sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026"
+  }
+}

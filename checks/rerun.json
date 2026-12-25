@@ -1,0 +1,48 @@
+{
+  "scope": "Final experiment only. Same CPU system, same data, model and parameters. These are repeat executions, not new test sets.",
+  "environment": "checks/environment.json",
+  "outputs": {
+    "results/cipd.jsonl": {
+      "reference_sha256": "137d0d70f7cd2d50f37f91db214e61e577ce2c8b117e37cb4c8a00b3d49594a6",
+      "rerun_sha256": {
+        "independent_local_rerun": "137d0d70f7cd2d50f37f91db214e61e577ce2c8b117e37cb4c8a00b3d49594a6",
+        "reproduce_offline": "137d0d70f7cd2d50f37f91db214e61e577ce2c8b117e37cb4c8a00b3d49594a6"
+      },
+      "rows": 162,
+      "both_byte_identical": true
+    },
+    "results/predictions.jsonl": {
+      "reference_sha256": "b1dad64cfb9f54ecca4104a1514bb553b30087e357ef28cdefbdefdbd10d52b6",
+      "rerun_sha256": {
+        "independent_local_rerun": "b1dad64cfb9f54ecca4104a1514bb553b30087e357ef28cdefbdefdbd10d52b6",
+        "reproduce_offline": "b1dad64cfb9f54ecca4104a1514bb553b30087e357ef28cdefbdefdbd10d52b6"
+      },
+      "rows": 700,
+      "both_byte_identical": true
+    },
+    "results/public_eval.json": {
+      "reference_sha256": "57f923f2a4ca0e762a6acde946f0078545e4ac5b235cfd5e04d20dde8b5cff6a",
+      "rerun_sha256": {
+        "independent_local_rerun": "57f923f2a4ca0e762a6acde946f0078545e4ac5b235cfd5e04d20dde8b5cff6a",
+        "reproduce_offline": "57f923f2a4ca0e762a6acde946f0078545e4ac5b235cfd5e04d20dde8b5cff6a"
+      },
+      "both_byte_identical": true
+    },
+    "results/validation.jsonl": {
+      "reference_sha256": "6389dd4a34a63aa992d9bed3632e29dd9f33dd3f6c89a15105a448ca1a327c35",
+      "rerun_sha256": {
+        "independent_local_rerun": "6389dd4a34a63aa992d9bed3632e29dd9f33dd3f6c89a15105a448ca1a327c35",
+        "reproduce_offline": "6389dd4a34a63aa992d9bed3632e29dd9f33dd3f6c89a15105a448ca1a327c35"
+      },
+      "rows": 384,
+      "both_byte_identical": true
+    }
+  },
+  "reproduced_png_byte_identical": {
+    "fig1_changes.png": true,
+    "fig2_hard.png": true,
+    "fig3_held.png": true,
+    "fig4_form.png": true,
+    "fig5_lang.png": true
+  }
+}

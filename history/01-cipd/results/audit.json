@@ -1,0 +1,48 @@
+{
+  "train": {
+    "records": 472,
+    "positive": 192,
+    "negative": 280,
+    "unique_texts": 289
+  },
+  "test": {
+    "records": 162,
+    "positive": 66,
+    "negative": 96,
+    "unique_texts": 98,
+    "records_also_in_train": 72,
+    "positive_records_also_in_train": 21,
+    "unique_texts_also_in_train": 33
+  },
+  "robustness": {
+    "records": 440,
+    "positive": 280,
+    "negative": 160,
+    "unique_texts": 424,
+    "records_also_in_train": 22,
+    "positive_records_also_in_train": 13,
+    "unique_texts_also_in_train": 20,
+    "levels": {
+      "L1_装饰": {
+        "positive": 60,
+        "negative": 20
+      },
+      "L2_同音": {
+        "positive": 60,
+        "negative": 20
+      },
+      "L3_拆字": {
+        "positive": 60,
+        "negative": 20
+      },
+      "L4_混合": {
+        "positive": 60,
+        "negative": 20
+      },
+      "clean": {
+        "positive": 40,
+        "negative": 80
+      }
+    }
+  }
+}

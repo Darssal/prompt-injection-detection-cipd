@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# Retain byte-for-byte checksums of source datasets and published outputs.
+*.jsonl -text
+*.csv -text
+*.json -text
+/src/*.py -text
+*.png binary
+*.pdf binary
+*.jpg binary
